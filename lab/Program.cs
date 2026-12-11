@@ -33,21 +33,43 @@
 
 
 
-// Задание 3
-int number = Convert.ToInt32(Console.ReadLine());
-int positiveCount = 0;
-int negativeCount = 0;
-while (number != 0)
+// // Задание 3
+// int number = Convert.ToInt32(Console.ReadLine());
+// int positiveCount = 0;
+// int negativeCount = 0;
+// while (number != 0)
+// {
+//     if (number > 0)
+//     {
+//         positiveCount++;
+//     }
+//     else
+//     {
+//         negativeCount++;
+//     }
+//     number = Convert.ToInt32(Console.ReadLine());
+// }
+// Console.WriteLine($"Положительных чисел: {positiveCount}");
+// Console.WriteLine($"Отрицательных чисел: {negativeCount}");
+
+
+
+
+
+// Задание 4
+bool isGuessed = false;
+for (int attempt = 1; attempt <= 2; attempt++)
 {
-    if (number > 0)
+    Console.Write("Введите пароль: ");
+    string? password = Console.ReadLine();
+    if (password == "qwerty")
     {
-        positiveCount++;
+        Console.WriteLine("Доступ разрешён");
+        isGuessed = true;
+        break;
     }
-    else
-    {
-        negativeCount++;
-    }
-    number = Convert.ToInt32(Console.ReadLine());
 }
-Console.WriteLine($"Положительных чисел: {positiveCount}");
-Console.WriteLine($"Отрицательных чисел: {negativeCount}");
+if (!isGuessed)
+{
+    Console.WriteLine("Доступ заблокирован");
+}
