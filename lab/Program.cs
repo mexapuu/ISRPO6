@@ -13,19 +13,41 @@
 
 
 
-// Задание 2
-int sum3 = 0;
-int count7 = 0;
-for (int i = 1; i <= 100; i++)
+// // Задание 2
+// int sum3 = 0;
+// int count7 = 0;
+// for (int i = 1; i <= 100; i++)
+// {
+//     if (i % 3 == 0)
+//     {
+//         sum3 += i;
+//     }
+//     if (i % 7 == 0)
+//     {
+//         count7++;
+//     }
+// }
+// Console.WriteLine($"Сумма кратных 3: {sum3}");
+// Console.WriteLine($"Количество кратных 7: {count7}");
+
+
+
+
+// Задание 3
+int number = Convert.ToInt32(Console.ReadLine());
+int positiveCount = 0;
+int negativeCount = 0;
+while (number != 0)
 {
-    if (i % 3 == 0)
+    if (number > 0)
     {
-        sum3 += i;
+        positiveCount++;
     }
-    if (i % 7 == 0)
+    else
     {
-        count7++;
+        negativeCount++;
     }
+    number = Convert.ToInt32(Console.ReadLine());
 }
-Console.WriteLine($"Сумма кратных 3: {sum3}");
-Console.WriteLine($"Количество кратных 7: {count7}");
+Console.WriteLine($"Положительных чисел: {positiveCount}");
+Console.WriteLine($"Отрицательных чисел: {negativeCount}");
