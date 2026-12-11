@@ -56,20 +56,45 @@
 
 
 
-// Задание 4
-bool isGuessed = false;
-for (int attempt = 1; attempt <= 2; attempt++)
+// // Задание 4
+// bool isGuessed = false;
+// for (int attempt = 1; attempt <= 2; attempt++)
+// {
+//     Console.Write("Введите пароль: ");
+//     string? password = Console.ReadLine();
+//     if (password == "qwerty")
+//     {
+//         Console.WriteLine("Доступ разрешён");
+//         isGuessed = true;
+//         break;
+//     }
+// }
+// if (!isGuessed)
+// {
+//     Console.WriteLine("Доступ заблокирован");
+// }
+
+
+
+
+// Задание 5
+Console.Write("Введите число от 1 до 9: ");
+int n = Convert.ToInt32(Console.ReadLine());
+for (int i = 1; i <= 10; i++)
 {
-    Console.Write("Введите пароль: ");
-    string? password = Console.ReadLine();
-    if (password == "qwerty")
+    Console.WriteLine($"{n} x {i} = {n * i}");
+}
+
+// Задание 6
+for (int i = 1; i <= 30; i++)
+{
+    if (i % 3 == 0)
     {
-        Console.WriteLine("Доступ разрешён");
-        isGuessed = true;
+        continue;
+    }
+    if (i % 10 == 0 && i > 20)
+    {
         break;
     }
-}
-if (!isGuessed)
-{
-    Console.WriteLine("Доступ заблокирован");
+    Console.WriteLine(i);
 }
